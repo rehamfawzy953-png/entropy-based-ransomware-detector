@@ -5,6 +5,8 @@
 #include <sys/stat.h>
 #include <dirent.h>
 #include <string.h>
+#include <stdlib.h>
+#include <stdio.h>
 /* TODO: implement the three functions described in detector.h.
  * Hints: count byte frequencies in a size_t[256] table,
  *        H = -sum(p * log2(p)) over bytes with p > 0,
@@ -142,5 +144,5 @@ if (max == 0 || flagged == NULL) {
     closedir(dp);
 
     return count;
-}`        
+}        
 
